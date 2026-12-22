@@ -1,0 +1,12 @@
+{
+  "_comment": "Optional map regions using FH6 world coordinates (meters). Each zone can use a circle (x, z, radius) or box (min_x, max_x, min_z, max_z). Set 'image' to a Discord Art Asset key or a direct HTTPS image URL to show a regional photo.",
+  "zones": [
+    {
+      "name": "Sample Region (edit coordinates)",
+      "x": 0.0,
+      "z": 0.0,
+      "radius": 250.0,
+      "image": ""
+    }
+  ]
+}

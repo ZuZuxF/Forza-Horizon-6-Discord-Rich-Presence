@@ -1,0 +1,17 @@
+# Personal config & runtime caches
+config.json
+image_cache.json
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS clutter
+.DS_Store
+Thumbs.db
